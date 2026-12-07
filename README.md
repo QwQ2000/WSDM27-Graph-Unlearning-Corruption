@@ -1,7 +1,9 @@
 # GNN Unlearning Corruption
 
-Code for our work on GNN unlearning corruption, accepted at WSDM 2027 Findings.
-Adapted from [GIF-torch](https://github.com/wujcan/GIF-torch/).
+Code for our work on GNN unlearning corruption, accepted at WSDM 2027 Findings. Please find the full version of our paper on arXiv (https://arxiv.org/abs/2603.18570).
+
+
+This codebase is adapted from [GIF-torch](https://github.com/wujcan/GIF-torch/).
 
 ## Setup
 
@@ -38,3 +40,16 @@ the method and task explicitly.
 Datasets are downloaded automatically. Generated data and models stay under
 `code/temp_data/`. The original seed and split are preserved; `--num_runs` repeats
 model training on the same split and, for corruption, the same injected graph.
+
+## BibTeX
+If you find our work useful in your research, please cite the following in your manuscript:
+
+
+```
+@inproceedings{zhang2027attack,
+  title={Attack by Unlearning: Unlearning-Induced Adversarial Attacks on Graph Neural Networks},
+  author={Zhang, Jiahao and Wang, Yilong and Wang, Suhang},
+  booktitle={WSDM 2027 Findings},
+  year={2027}
+}
+```
